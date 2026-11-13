@@ -1,0 +1,12 @@
+Generate ▸ Subdivision Surface
+Lattice ▸ Lattice
+Lattice ▸ Lattice Deform Selected
+Object ▸ Modifiers ▸ Add Modifier ▸ Deform ▸ Lattice
+Deform ▸ Lattice
+   Lattice
+Object ▸ Modifiers ▸ Add Modifier ▸ Generate ▸ Wireframe
+Light ▸ Sun
+Shading (Z) ▸ Solid
+Object ▸ Modifiers ▸ Add Modifier ▸ Generate ▸ Solidify
+Object ▸ Modifiers ▸ Add Modifier ▸ Generate ▸ Mirror
+Generate ▸ Decimate
